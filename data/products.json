@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Black Suit",
+    "category": "Men's Fashion",
+    "price": 2499,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "Black",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-1.svg",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Casual Checked Shirt",
+    "category": "Men's Fashion",
+    "price": 699,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "color": "Black / Beige",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-2.svg",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Everyday White Sneakers",
+    "category": "Shoes & Footwear",
+    "price": 1299,
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "color": "White",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-3.svg",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Comfort Slide Slippers",
+    "category": "Shoes & Footwear",
+    "price": 499,
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "color": "Tan",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-4.svg",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Women's Pink Suit Set",
+    "category": "Fashion",
+    "price": 1599,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "Pink",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-5.svg",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Everyday Ballerina Flats",
+    "category": "Shoes & Footwear",
+    "price": 799,
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "color": "Nude",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-6.svg",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Linen Casual Shirt",
+    "category": "Men's Fashion",
+    "price": 899,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "color": "Olive",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-7.svg",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Minimal Strap Sandals",
+    "category": "Shoes & Footwear",
+    "price": 899,
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "color": "Brown",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-8.svg",
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "Printed Kurta Set",
+    "category": "Fashion",
+    "price": 1399,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "Blue",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-9.svg",
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Classic Black Loafers",
+    "category": "Shoes & Footwear",
+    "price": 1499,
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "color": "Black",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-10.svg",
+    "active": true
+  },
+  {
+    "id": 11,
+    "name": "Women's Everyday Dress",
+    "category": "Fashion",
+    "price": 1099,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "color": "Rose",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-11.svg",
+    "active": true
+  },
+  {
+    "id": 12,
+    "name": "Soft House Slippers",
+    "category": "Shoes & Footwear",
+    "price": 399,
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "color": "Cream",
+    "stock": 12,
+    "description": "A versatile everyday style from The Lazy Store. Demo listing \u2014 replace with your own product details.",
+    "image": "/assets/product-12.svg",
+    "active": true
+  }
+]

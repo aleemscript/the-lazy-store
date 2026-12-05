@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9d2ca"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+    <rect width="600" height="700" fill="url(#g)"/>
+    <circle cx="475" cy="115" r="75" fill="#ffffff" opacity=".35"/>
+    <path d="M0 570 Q160 520 300 575 T600 560 V700 H0Z" fill="#242424" opacity=".08"/>
+    <g fill="#242424" stroke="#ffffff" stroke-opacity=".28" stroke-width="5">
+      <path d="M210 185 Q250 145 300 165 Q350 145 390 185 L455 260 L405 310 L375 275 L390 525 Q300 560 210 525 L225 275 L195 310 L145 260Z"/>
+      <path d="M255 170 Q300 210 345 170" fill="none" stroke="#ffffff" stroke-width="9"/>
+    </g>
+    <text x="300" y="635" font-family="Arial" font-size="25" text-anchor="middle" fill="#555">THE LAZY STORE • DEMO</text>
+    </svg>
